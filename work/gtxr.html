@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GTXR Info Hub, Eden Smith</title>
+  <meta name="description" content="Case study: designing one place for Georgia Tech students to find their next step in extended reality.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="top">
+  <nav class="left cap" aria-label="Main">
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#about">About</a>
+    <a href="../resume.pdf">Resume</a>
+  </nav>
+  <a class="logo" href="../index.html">
+    <b>Eden Smith</b>
+    <small>Product designer · Atlanta</small>
+    <span class="stitch"></span>
+  </a>
+  <nav class="right cap" aria-label="Elsewhere">
+    <a class="opt" href="https://www.linkedin.com/in/edensmith2025/">LinkedIn</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<header class="cs-hero">
+  <div>
+    <a class="back cap" href="../index.html#work">← All work</a>
+    <h1 class="cs-title">GTXR Info Hub</h1>
+    <p class="sub">A job board that gives XR-curious students one place to find their next step</p>
+    <p class="key"><span class="cap">The big insight</span>Students ruled themselves out of XR before they ever applied, and the ones who got in did it through connections.</p>
+    <dl class="meta">
+      <div><dt class="cap">My role</dt><dd>Product designer: led Figma design, research and writing</dd></div>
+      <div><dt class="cap">Team</dt><dd>5 designers, HCI course</dd></div>
+      <div><dt class="cap">Timeline</dt><dd>10 weeks, Spring 2026</dd></div>
+      <div><dt class="cap">Tools</dt><dd>Figma, Qualtrics</dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="cover"><figure><img class="shot" src="../images/gtxr/cover.jpg" alt="GTXR Info Hub web dashboard on a laptop, welcoming Tom with recommended lab openings" loading="lazy"></figure></div>
+<div>
+
+  <div class="cs-body">
+    <ul class="toc cap" aria-label="On this page">
+      <li><a href="#problem">Problem</a></li>
+      <li><a href="#research">What we uncovered</a></li>
+      <li><a href="#design">What we made</a></li>
+      <li><a href="#iteration">What changed</a></li>
+      <li><a href="#reflection">What I'd carry forward</a></li>
+    </ul>
+
+    <div>
+      <section id="problem">
+        <h2>The problem</h2>
+        <p>Georgia Tech has a lot of extended reality work going on, but students mostly find it through events or cold emails to professors. Cold emails often go unanswered, and walking up to a professor at an event is intimidating when you're new.</p>
+        <p>We were designing for two groups: students who are curious about XR but don't know where to start, and experienced students looking for research and paid roles.</p>
+        <p class="hmw">How might we give both groups one place to find their next step in XR?</p>
+      </section>
+
+      <section id="research">
+        <h2>What we uncovered</h2>
+        <p>We ran 10 semi-structured interviews with students, club leaders and one faculty member.</p>
+        <ul class="findings">
+          <li><strong>Connections decide who gets in.</strong>GTXR club members found roles through peers and referrals. Everyone else relied on cold emails.</li>
+          <li><strong>There's no central place to look.</strong>Students pieced opportunities together from lab websites, papers, club meetings and email, which discouraged the least-connected students most.</li>
+          <li><strong>Students rule themselves out too early.</strong>Many assumed they needed advanced Unity or Blender skills. Experienced members said professors care more about genuine interest, visualization skills and empathy for users.</li>
+        </ul>
+        <figure><img class="shot" src="../images/gtxr/affinity.jpg" alt="Affinity map of sticky notes grouping interview findings" loading="lazy"><figcaption>Our final affinity map from 10 interviews.</figcaption></figure>
+      </section>
+
+      <section id="design">
+        <h2>What we made</h2>
+        <p>I led the Figma work for a website and a mobile app, covering three core flows: discovering opportunities, browsing research openings and building a profile.</p>
+        <h3>Dashboard</h3>
+        <p>Matches lab openings to your profile and tracks your progress through XR foundations with a badge, so newcomers can see a path instead of a wall.</p>
+        <h3>Research openings</h3>
+        <p>Each listing shows a match score, the lab, required skills and whether it's paid, for credit or volunteer. Filters cover major, skill and pay.</p>
+        <figure><img class="shot" src="../images/gtxr/research-openings.jpg" alt="Browse Research Openings page on a laptop with filters and listings" loading="lazy"><figcaption>Research openings on the web, with filters for major, skill and pay.</figcaption></figure><figure><img class="shot" src="../images/gtxr/mobile.jpg" alt="Three mobile screens: home, tutorials and networking" loading="lazy"><figcaption>The mobile app: home, tutorials and networking with students who share your interests.</figcaption></figure>
+      </section>
+
+      <section id="iteration">
+        <h2>What changed</h2>
+        <h3>Scoring three directions</h3>
+        <p>We scored three design directions against our requirements. Each teammate rated them independently and we averaged the scores. The web platform scored highest for research discovery, while the mobile concept was strongest for communication and ease of learning.</p>
+        <div class="score" aria-label="Average score for research discovery">
+          <div class="row"><span>Web platform</span><span class="bar"><span style="width:80.6%"></span></span><b>4.03</b></div>
+        </div>
+        <p class="small">Out of 5. Add the other two directions' scores here if you have them.</p>
+        <p>The final design combined the strongest ideas from each, including tap-to-connect for in-person networking and tap-to-check-in for GTXR events.</p>
+
+        <h3>Designing for the other half</h3>
+        <p>Feedback showed we had only designed for students, even though faculty are half of the matching problem. We added a faculty flow for posting listings with skill requirements and reviewing applicants, plus a "GTXR Recommended" tab that surfaces candidates the club trusts.</p>
+
+        <h3>One label, big difference</h3>
+        <p>A Qualtrics survey found that almost no one understood how to reach endorsements, because the only way in was a star icon. Adding a simple text label resolved the confusion.</p>
+        <figure><img class="shot" src="../images/gtxr/endorse-label.jpg" alt="Mobile home screen with a gold star and the word endorse beneath it" loading="lazy"><figcaption>After the survey: the star now says "endorse".</figcaption></figure>
+      </section>
+
+      <section id="reflection">
+        <h2>What I'd carry forward</h2>
+        <p>An affordance that feels obvious to the designer may not be obvious to anyone else, and only testing with real people shows you that. Next time I'd refresh the visual design to feel more modern and retest to see how it changes the experience.</p>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div class="dusk" aria-hidden="true"></div>
+<section class="credits-roll night" aria-labelledby="credits-title">
+  <h2 class="cap" id="credits-title">Credits</h2>
+  <p class="note">No project here was made alone.</p>
+  <dl>
+      <dt>Lead product design</dt><dd>Eden Smith</dd>
+      <dt>Research &amp; writing</dt><dd>Eden Smith</dd>
+      <dt>Design team</dt><dd>Prithiv Premkumar, Ziwen Luo, Madhavan Balasubramaniam</dd>
+      <dt>Interviews</dt><dd>10 students, club leaders and a faculty member</dd>
+      <dt>Survey</dt><dd>Qualtrics respondents</dd>
+      <dt>Filmed on location</dt><dd>Georgia Tech, Spring 2026</dd>
+  </dl>
+</section>
+<a class="next night" href="khan-academy.html">
+  <span class="cap small">Next project</span>
+  <p class="cs-title">Adaptive Learning Module</p>
+</a>
+
+<footer class="foot night">
+  <div class="legal on-night"><span>© 2026 Eden Smith · <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Skate back to top ↑</a></span><span><a href="mailto:smitheden01@gmail.com">smitheden01@gmail.com</a> · <a href="https://www.linkedin.com/in/edensmith2025/">LinkedIn</a></span></div>
+</footer>
+
+<script src="../cursor.js" defer></script>
+</body>
+</html>

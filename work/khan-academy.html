@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adaptive Learning Module, Eden Smith</title>
+  <meta name="description" content="Case study: a proposed Khan Academy feature that helps students catch the skill they're missing without breaking their momentum.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="top">
+  <nav class="left cap" aria-label="Main">
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#about">About</a>
+    <a href="../resume.pdf">Resume</a>
+  </nav>
+  <a class="logo" href="../index.html">
+    <b>Eden Smith</b>
+    <small>Product designer · Atlanta</small>
+    <span class="stitch"></span>
+  </a>
+  <nav class="right cap" aria-label="Elsewhere">
+    <a class="opt" href="https://www.linkedin.com/in/edensmith2025/">LinkedIn</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<header class="cs-hero">
+  <div>
+    <a class="back cap" href="../index.html#work">← All work</a>
+    <h1 class="cs-title">Adaptive Learning Module</h1>
+    <p class="sub">A Khan Academy feature that finds the skill behind a wrong answer and keeps students moving</p>
+    <p class="key"><span class="cap">The big insight</span>Students kept clicking past mistakes because nothing told them which earlier skill they were missing.</p>
+    <dl class="meta">
+      <div><dt class="cap">My role</dt><dd>Product designer: research, Figma design and writing</dd></div>
+      <div><dt class="cap">Team</dt><dd>4 designers, Education Technology course</dd></div>
+      <div><dt class="cap">Timeline</dt><dd>10 weeks, Spring 2026</dd></div>
+      <div><dt class="cap">Tools</dt><dd>Figma, Miro</dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="cover"><figure><video class="shot" src="../images/khan/quiz-final.mp4" poster="../images/khan/quiz-final.jpg" autoplay muted loop playsinline aria-label="Final quiz prototype giving instant feedback on a parametric equations question"></video></figure></div>
+<div>
+
+  <div class="cs-body">
+    <ul class="toc cap" aria-label="On this page">
+      <li><a href="#problem">Problem</a></li>
+      <li><a href="#research">What we uncovered</a></li>
+      <li><a href="#design">What we made</a></li>
+      <li><a href="#testing">What changed</a></li>
+      <li><a href="#reflection">What I'd carry forward</a></li>
+    </ul>
+
+    <div>
+      <section id="problem">
+        <h2>The problem</h2>
+        <p>Khan Academy has thousands of free lessons, but after a wrong quiz answer, what happens next is up to the student. Many keep clicking through instead of going back to the skill they missed. Mistakes pile up, scores drop, and motivation fades before the gap ever gets fixed.</p>
+        <p>We designed for two kinds of students: those who hit a wall mid-quiz and can't tell which earlier skill caused it, and self-driven students who want a faster way to find and fix weak spots before a test.</p>
+        <figure><img class="shot" src="../images/khan/classroom-haiti.jpg" alt="A young girl with red hair clips sitting at a wooden desk in a sunlit classroom, among other students" loading="lazy"><figcaption>A classroom in Haiti. Photo by Eden Smith.</figcaption></figure>
+        <p class="hmw">How might we help students catch the skill they're missing without breaking their momentum?</p>
+      </section>
+
+      <section id="research">
+        <h2>What we uncovered</h2>
+        <p>We interviewed students and grouped what we heard with affinity diagramming.</p>
+        <ul class="findings">
+          <li><strong>The interface felt overwhelming.</strong>Students wanted a simpler, better-organized experience.</li>
+          <li><strong>Gaps in foundational knowledge kept tripping people up.</strong>A wrong answer often traced back to a skill from much earlier.</li>
+          <li><strong>Feedback wasn't actionable.</strong>After answering, there was no clear signal about what to do next.</li>
+        </ul>
+        <p>We grounded the concept in learning theory: constructivism, Vygotsky's Zone of Proximal Development (keeping difficulty just past what a learner can already do), and McGee and Martin's work on how students can come to see struggle as part of their identity.</p>
+        <div class="gallery"><figure><img class="shot" src="../images/khan/affinity.jpg" alt="Sticky notes grouped under lesson content, UI design and app functionality" loading="lazy"></figure><figure><img class="shot" src="../images/khan/themes.jpg" alt="Sticky notes sorted into five themes" loading="lazy"></figure></div><p class="small">Interview notes grouped by topic, then sorted into themes.</p>
+      </section>
+
+      <section id="design">
+        <h2>What we made</h2>
+        <ol class="steps">
+          <li><strong>Paper sketches</strong> of the core adaptive loop.</li>
+          <li><strong>A storyboard</strong> following Alex, a 21-year-old online student who gets several similar questions wrong.</li>
+          <li><strong>Mid-fidelity Figma screens</strong> inside Khan Academy's existing app layout. We cut a skill map at this stage because it pulled attention from the core job.</li>
+        </ol>
+        <h3>How it works</h3>
+        <p>After a post-lesson quiz, the system looks for patterns in the missed questions, names the specific skill gap and points the student to the lesson area that needs work. A short module targets that gap, the student retries the original problem, and their progress updates. Question-by-question feedback and clear correct and incorrect cues support each step.</p>
+        <figure><img class="shot" src="../images/khan/sketches.jpg" alt="Paper sketches of the adaptive learning loop" loading="lazy"><figcaption>Paper sketches of the core loop.</figcaption></figure><figure><img class="shot" src="../images/khan/storyboard.jpg" alt="Storyboard of Alex getting questions wrong, being guided to a skill module and succeeding" loading="lazy"><figcaption>The storyboard: Alex gets stuck, the system spots the skill gap, and Alex tries again.</figcaption></figure><figure><img class="shot" src="../images/khan/hifi-screens.jpg" alt="Lesson suggestion and lesson review screens" loading="lazy"><figcaption>High-fidelity lesson suggestion and lesson review screens.</figcaption></figure>
+      </section>
+
+      <section id="testing">
+        <h2>What changed in testing</h2>
+        <h3>Round one, low fidelity</h3>
+        <p>Students wanted clearer explanations, the skill gap named outright, and context for why they were being sent to a lesson.</p>
+        <h3>Round two, mid fidelity</h3>
+        <p>We added question-by-question feedback and clearer skill messaging. Students then asked for stronger reasoning behind correct answers, more in-app guidance and more polished visuals.</p>
+        <h3>Round three, high fidelity</h3>
+        <p>With clearer navigation and better visual feedback, students found the flow easy to follow, valued getting feedback right after a wrong answer and appreciated that it responded to them personally. Remaining feedback asked for deeper explanations and more UI refinement.</p>
+        <div class="gallery"><figure><video class="shot" src="../images/khan/quiz-round-a.mp4" poster="../images/khan/quiz-round-a.jpg" autoplay muted loop playsinline aria-label="Earlier quiz prototype"></video></figure><figure><video class="shot" src="../images/khan/quiz-round-b.mp4" poster="../images/khan/quiz-round-b.jpg" autoplay muted loop playsinline aria-label="Quiz prototype with teal answer buttons"></video></figure></div><p class="small">Quiz prototypes from our testing rounds.</p>
+      </section>
+
+      <section id="reflection">
+        <h2>What I'd carry forward</h2>
+        <p>Each round taught me that students need the reason behind a redirect, not just the redirect. Guidance has to work on its own without a facilitator in the room, and explaining why a right answer is right matters as much as correcting a wrong one.</p>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div class="dusk" aria-hidden="true"></div>
+<section class="credits-roll night" aria-labelledby="credits-title">
+  <h2 class="cap" id="credits-title">Credits</h2>
+  <p class="note">No project here was made alone.</p>
+  <dl>
+      <dt>Product design</dt><dd>Eden Smith</dd>
+      <dt>Research &amp; writing</dt><dd>Eden Smith</dd>
+      <dt>Design team</dt><dd>Cesar Lopez, Saanvi Patel, Reeda Shimaz</dd>
+      <dt>Starring</dt><dd>Alex, our storyboard student</dd>
+      <dt>Participants</dt><dd>Students across three testing rounds</dd>
+      <dt>Filmed on location</dt><dd>Georgia Tech, Spring 2026</dd>
+  </dl>
+</section>
+<a class="next night" href="diabetes-tracker.html">
+  <span class="cap small">Next project</span>
+  <p class="cs-title">Diabetes Tracker</p>
+</a>
+
+<footer class="foot night">
+  <div class="legal on-night"><span>© 2026 Eden Smith · <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Skate back to top ↑</a></span><span><a href="mailto:smitheden01@gmail.com">smitheden01@gmail.com</a> · <a href="https://www.linkedin.com/in/edensmith2025/">LinkedIn</a></span></div>
+</footer>
+
+<script src="../cursor.js" defer></script>
+</body>
+</html>

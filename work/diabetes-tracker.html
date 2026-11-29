@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diabetes Tracker, Eden Smith</title>
+  <meta name="description" content="Case study: a patient dashboard that brings glucose, medications, labs and lifestyle into one view.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="top">
+  <nav class="left cap" aria-label="Main">
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#about">About</a>
+    <a href="../resume.pdf">Resume</a>
+  </nav>
+  <a class="logo" href="../index.html">
+    <b>Eden Smith</b>
+    <small>Product designer · Atlanta</small>
+    <span class="stitch"></span>
+  </a>
+  <nav class="right cap" aria-label="Elsewhere">
+    <a class="opt" href="https://www.linkedin.com/in/edensmith2025/">LinkedIn</a>
+    <a href="../index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<header class="cs-hero">
+  <div>
+    <a class="back cap" href="../index.html#work">← All work</a>
+    <h1 class="cs-title">Diabetes Tracker</h1>
+    <p class="sub">One place for people with diabetes to see glucose, medications, labs and lifestyle at a glance</p>
+    <p class="key"><span class="cap">The big insight</span>Patients already had the data. It was just scattered across too many tools to be useful. </p>
+    <dl class="meta">
+      <div><dt class="cap">My role</dt><dd>Designer and researcher</dd></div>
+      <div><dt class="cap">Team</dt><dd>3 members</dd></div>
+      <div><dt class="cap">Timeline</dt><dd>10 weeks, 4 sprints</dd></div>
+      <div><dt class="cap">Platform</dt><dd>Web app, deployed</dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="cover"><figure><img class="shot" src="../images/diabetes/cover.jpg" alt="Diabetes Tracker on a laptop showing the patient profile and Log Your Health screen" loading="lazy"></figure></div>
+<div>
+
+  <div class="cs-body">
+    <ul class="toc cap" aria-label="On this page">
+      <li><a href="#problem">Problem</a></li>
+      <li><a href="#research">What we uncovered</a></li>
+      <li><a href="#process">How we built it</a></li>
+      <li><a href="#solution">What we made</a></li>
+      <li><a href="#next">What's next</a></li>
+    </ul>
+
+    <div>
+      <section id="problem">
+        <h2>The problem</h2>
+        <p>People with diabetes track glucose, insulin, lab results and lifestyle, but that data is spread across several tools. That makes trends hard to see and early action harder to take.</p>
+        <p class="hmw">How might we give patients one place to see their whole health picture at a glance?</p>
+      </section>
+
+      <section id="research">
+        <h2>What the research uncovered</h2>
+        <p>Instead of interviews, we grounded the project in academic literature on diabetes self-management and health dashboards.</p>
+        <ul class="findings">
+          <li><strong>Daily self-management drives outcomes.</strong>Treatment depends heavily on what patients do day to day, so the data has to be easy to read every day.</li>
+          <li><strong>Existing tools are single-purpose.</strong>Dedicated insulin apps exist, but they don't show other medications, labs, weight and lifestyle together.</li>
+          <li><strong>The need is large.</strong>The World Health Organization estimates around 830 million people live with diabetes worldwide.</li>
+        </ul>
+        <p>To test with realistic data while respecting patient privacy, we used Synthea synthetic patient records in the FHIR health data standard.</p>
+      </section>
+
+      <section id="process">
+        <h2>How we built it</h2>
+        <p>We planned four sprints and tracked work on a GitHub Projects board, naming risks up front: complex FHIR structures, hard-to-map lab codes, inconsistent medication data, misleading AI responses and API costs.</p>
+        <ol class="steps">
+          <li><strong>Setup and data:</strong> connecting synthetic patient data and designing the database.</li>
+          <li><strong>Core dashboard:</strong> layout, glucose charts, insulin, medication and HbA1c views, weight and lifestyle tracking.</li>
+          <li><strong>AI assistant:</strong> a chat interface that answers questions about the patient's own data, with medical guardrails.</li>
+          <li><strong>Polish and launch:</strong> secure sign-in, visual styling, testing and a live demo.</li>
+        </ol>
+        <figure><img class="shot" src="../images/diabetes/layout-sketch.jpg" alt="Early dashboard layout: reminders, alerts and AI analysis on top; labs, notes, medication log, lifestyle and glucose charts below" loading="lazy"><figcaption>The first dashboard layout.</figcaption></figure><figure><img class="shot" src="../images/diabetes/architecture.jpg" alt="Architecture diagram: user, Next.js frontend, FastAPI backend, Supabase database, FHIR dataset and OpenAI" loading="lazy"><figcaption>How the pieces connect.</figcaption></figure>
+      </section>
+
+      <section id="solution">
+        <h2>What we made</h2>
+        <p>A patient-facing dashboard with reminders, alerts and AI insights at the top, and labs, notes, logs, lifestyle tracking and glucose charts below.</p>
+        <h3>What shipped</h3>
+        <ul class="steps">
+          <li>Real-time glucose trends, with the latest blood glucose and HbA1c values highlighted</li>
+          <li>Medication, lab result and lifestyle tracking</li>
+          <li>One logging screen for glucose, HbA1c, insulin, medication, exercise and sleep</li>
+          <li>Exercise and sleep shown as simple bar charts</li>
+          <li>An AI assistant for plain-language questions about your own data</li>
+        </ul>
+        <p class="small">Built with Next.js, FastAPI, Supabase and the OpenAI API, and deployed on Railway.</p>
+        <figure><img class="shot" src="../images/diabetes/trends.jpg" alt="Blood glucose and HbA1c trend charts" loading="lazy"><figcaption>Glucose and HbA1c trends, with the latest value highlighted.</figcaption></figure><div class="gallery"><figure><img class="shot" src="../images/diabetes/lifestyle.jpg" alt="Lifestyle page with exercise and sleep logs" loading="lazy"></figure><figure><img class="shot" src="../images/diabetes/log-exercise.jpg" alt="Log exercise form" loading="lazy"></figure></div><p class="small">Lifestyle tracking and the log exercise form.</p>
+      </section>
+
+      <section id="next">
+        <h2>What's next</h2>
+        <p>Work in progress includes tightening the AI assistant's guardrails and prompts, improving sign-in and sessions, and refining the dashboard's UX. The next step I'd prioritize is usability testing with people who manage diabetes every day.</p>
+      </section>
+    </div>
+  </div>
+</div>
+
+<div class="dusk" aria-hidden="true"></div>
+<section class="credits-roll night" aria-labelledby="credits-title">
+  <h2 class="cap" id="credits-title">Credits</h2>
+  <p class="note">No project here was made alone.</p>
+  <dl>
+      <dt>Design &amp; research</dt><dd>Eden Smith</dd>
+      <dt>Team</dt><dd>Keller Smith, Tyler Cady</dd>
+      <dt>Synthetic patients</dt><dd>Synthea</dd>
+      <dt>Built with</dt><dd>Next.js, FastAPI, Supabase, OpenAI</dd>
+      <dt>Filmed on location</dt><dd>Georgia Tech, 2026</dd>
+  </dl>
+</section>
+<a class="next night" href="crochet.html">
+  <span class="cap small">Next project</span>
+  <p class="cs-title">Crochet Micro-learning</p>
+</a>
+
+<footer class="foot night">
+  <div class="legal on-night"><span>© 2026 Eden Smith · <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Skate back to top ↑</a></span><span><a href="mailto:smitheden01@gmail.com">smitheden01@gmail.com</a> · <a href="https://www.linkedin.com/in/edensmith2025/">LinkedIn</a></span></div>
+</footer>
+
+<script src="../cursor.js" defer></script>
+</body>
+</html>
