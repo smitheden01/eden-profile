@@ -6,33 +6,35 @@
   <title>Adaptive Learning Module, Eden Smith</title>
   <meta name="description" content="Case study: a proposed Khan Academy feature that helps students catch the skill they're missing without breaking their momentum.">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&family=Noto+Sans+SC:wght@400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
 
-<header class="top">
-  <nav class="left cap" aria-label="Main">
-    <a href="../index.html#work">Work</a>
-    <a href="../index.html#about">About</a>
-    <a href="../resume.pdf">Resume</a>
-  </nav>
-  <a class="logo" href="../index.html">
-    <b>Eden Smith</b>
-    <small>Product designer · Atlanta</small>
-    <span class="stitch"></span>
-  </a>
-  <nav class="right cap" aria-label="Elsewhere">
-    <a class="opt" href="https://www.linkedin.com/in/edensmith2025/">LinkedIn</a>
-    <a href="../index.html#contact">Contact</a>
-  </nav>
-</header>
+<div class="grain">
+
+<nav style="max-width: 1200px; margin: 0 auto; padding: 20px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(198,209,217,0.18)">
+  <a href="../index.html" style="font-family: Cormorant, serif; font-weight: 400; font-size: 30px; line-height: 1; color: #FCEC7B; text-decoration: none"><span style="font-weight: 700">e</span>den</a>
+  <div style="display: flex; gap: 4px; flex-wrap: wrap; font-size: 14px">
+    <a href="../index.html#work" style="color: #FBF0DD; text-decoration: none; padding: 12px 14px; border-bottom: 1px solid #FCEC7B">Work</a>
+    <a href="../about.html" style="color: #C6D1D9; text-decoration: none; padding: 12px 14px">About</a>
+    <a href="../resume.pdf" style="color: #C6D1D9; text-decoration: none; padding: 12px 14px">Resume ↗</a>
+  </div>
+</nav>
 
 <header class="cs-hero">
-  <div>
-    <a class="back cap" href="../index.html#work">← All work</a>
-    <h1 class="cs-title">Adaptive Learning Module</h1>
-    <p class="sub">A Khan Academy feature that finds the skill behind a wrong answer and keeps students moving</p>
-    <p class="key"><span class="cap">The big insight</span>Students kept clicking past mistakes because nothing told them which earlier skill they were missing.</p>
+  <div class="wrap">
+    <div class="cs-nav"><a href="../index.html#work">← Back to work</a><a href="diabetes-tracker.html">Next work →</a></div>
+    <div class="cs-head">
+      <h1 class="cs-title">Adaptive Learning Module</h1>
+      <div>
+        <p class="sub">A Khan Academy feature that finds the skill behind a wrong answer and keeps students moving</p>
+        <p class="tags">Mobile · Ed tech · User research</p>
+        <p class="key"><span class="cap">The big insight</span>Students kept clicking past mistakes because nothing told them which earlier skill they were missing.</p>
+      </div>
+    </div>
     <dl class="meta">
       <div><dt class="cap">My role</dt><dd>Product designer: research, Figma design and writing</dd></div>
       <div><dt class="cap">Team</dt><dd>4 designers, Education Technology course</dd></div>
@@ -46,16 +48,10 @@
 <div>
 
   <div class="cs-body">
-    <ul class="toc cap" aria-label="On this page">
-      <li><a href="#problem">Problem</a></li>
-      <li><a href="#research">What we uncovered</a></li>
-      <li><a href="#design">What we made</a></li>
-      <li><a href="#testing">What changed</a></li>
-      <li><a href="#reflection">What I'd carry forward</a></li>
-    </ul>
 
     <div>
       <section id="problem">
+        <p class="phase"><span class="on">Discover</span> · <span>Define</span> · <span>Develop</span> · <span>Deliver</span> · <span>Reflect</span></p>
         <h2>The problem</h2>
         <p>Khan Academy has thousands of free lessons, but after a wrong quiz answer, what happens next is up to the student. Many keep clicking through instead of going back to the skill they missed. Mistakes pile up, scores drop, and motivation fades before the gap ever gets fixed.</p>
         <p>We designed for two kinds of students: those who hit a wall mid-quiz and can't tell which earlier skill caused it, and self-driven students who want a faster way to find and fix weak spots before a test.</p>
@@ -64,6 +60,7 @@
       </section>
 
       <section id="research">
+        <p class="phase"><span>Discover</span> · <span class="on">Define</span> · <span>Develop</span> · <span>Deliver</span> · <span>Reflect</span></p>
         <h2>What we uncovered</h2>
         <p>We interviewed students and grouped what we heard with affinity diagramming.</p>
         <ul class="findings">
@@ -76,6 +73,7 @@
       </section>
 
       <section id="design">
+        <p class="phase"><span>Discover</span> · <span>Define</span> · <span class="on">Develop</span> · <span>Deliver</span> · <span>Reflect</span></p>
         <h2>What we made</h2>
         <ol class="steps">
           <li><strong>Paper sketches</strong> of the core adaptive loop.</li>
@@ -88,6 +86,7 @@
       </section>
 
       <section id="testing">
+        <p class="phase"><span>Discover</span> · <span>Define</span> · <span>Develop</span> · <span class="on">Deliver</span> · <span>Reflect</span></p>
         <h2>What changed in testing</h2>
         <h3>Round one, low fidelity</h3>
         <p>Students wanted clearer explanations, the skill gap named outright, and context for why they were being sent to a lesson.</p>
@@ -98,7 +97,8 @@
         <div class="gallery"><figure><video class="shot" src="../images/khan/quiz-round-a.mp4" poster="../images/khan/quiz-round-a.jpg" autoplay muted loop playsinline aria-label="Earlier quiz prototype"></video></figure><figure><video class="shot" src="../images/khan/quiz-round-b.mp4" poster="../images/khan/quiz-round-b.jpg" autoplay muted loop playsinline aria-label="Quiz prototype with teal answer buttons"></video></figure></div><p class="small">Quiz prototypes from our testing rounds.</p>
       </section>
 
-      <section id="reflection">
+      <section id="reflection" class="card">
+        <p class="phase"><span>Discover</span> · <span>Define</span> · <span>Develop</span> · <span>Deliver</span> · <span class="on">Reflect</span></p>
         <h2>What I'd carry forward</h2>
         <p>Each round taught me that students need the reason behind a redirect, not just the redirect. Guidance has to work on its own without a facilitator in the room, and explaining why a right answer is right matters as much as correcting a wrong one.</p>
       </section>
@@ -106,8 +106,7 @@
   </div>
 </div>
 
-<div class="dusk" aria-hidden="true"></div>
-<section class="credits-roll night" aria-labelledby="credits-title">
+<section class="credits-roll" aria-labelledby="credits-title">
   <h2 class="cap" id="credits-title">Credits</h2>
   <p class="note">No project here was made alone.</p>
   <dl>
@@ -119,15 +118,66 @@
       <dt>Filmed on location</dt><dd>Georgia Tech, Spring 2026</dd>
   </dl>
 </section>
-<a class="next night" href="diabetes-tracker.html">
-  <span class="cap small">Next project</span>
-  <p class="cs-title">Diabetes Tracker</p>
-</a>
+<a class="next" href="diabetes-tracker.html"><span class="small">Next →</span><span class="go">Diabetes Tracker</span></a>
 
-<footer class="foot night">
-  <div class="legal on-night"><span>© 2026 Eden Smith · <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Skate back to top ↑</a></span><span><a href="mailto:smitheden01@gmail.com">smitheden01@gmail.com</a> · <a href="https://www.linkedin.com/in/edensmith2025/">LinkedIn</a></span></div>
+<nav class="toc-float" id="toc" aria-label="On this page">
+  <ul>
+      <li><a href="#problem">Problem</a></li>
+      <li><a href="#research">What we uncovered</a></li>
+      <li><a href="#design">What we made</a></li>
+      <li><a href="#testing">What changed</a></li>
+      <li><a href="#reflection">What I'd carry forward</a></li>
+    </ul>
+  <button type="button" id="toc-toggle" aria-expanded="true">Collapse <span>−</span></button>
+</nav>
+<a class="to-top" id="to-top" href="#" aria-label="Back to top">↑</a>
+<script>
+{
+  const toc = document.getElementById('toc'), top = document.getElementById('to-top');
+  const cover = document.querySelector('.cover') || document.querySelector('.cs-hero');
+  const links = toc ? [...toc.querySelectorAll('a')] : [];
+  const secs = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const onScroll = () => {
+    const past = cover.getBoundingClientRect().bottom < 0;
+    const end = document.querySelector('.credits-roll');
+    const atEnd = end && end.getBoundingClientRect().top < innerHeight * 0.6;
+    if (toc) toc.classList.toggle('show', past && !atEnd);
+    top.classList.toggle('show', past);
+    let cur = secs[0];
+    for (const s of secs) if (s.getBoundingClientRect().top < innerHeight * 0.35) cur = s;
+    links.forEach(a => a.classList.toggle('on', cur && a.getAttribute('href') === '#' + cur.id));
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  const btn = document.getElementById('toc-toggle');
+  if (btn) btn.addEventListener('click', () => {
+    const closed = toc.classList.toggle('closed');
+    btn.setAttribute('aria-expanded', String(!closed));
+    btn.firstChild.textContent = closed ? 'Contents ' : 'Collapse ';
+    btn.lastElementChild.textContent = closed ? '+' : '−';
+  });
+  top.addEventListener('click', e => { e.preventDefault(); scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+}
+</script>
+<footer style="max-width: 1100px; margin: 0 auto; padding: 0 32px 40px">
+  <div style="border-top: 1px solid rgba(198,209,217,0.18); padding-top: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px">
+    <div style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #C6D1D9">
+      <span>© Eden Smith 2026</span>
+      <span>Crocheted between prototypes · supervised by Prince &amp; Coco</span>
+    </div>
+    <span style="font-family: Cormorant, serif; font-weight: 600; font-size: 22px; color: #FBF0DD">Let’s build something true, that people <em>enjoy</em></span>
+    <div style="display: flex; gap: 4px; font-size: 14px">
+      <a href="mailto:smitheden01@gmail.com" style="color: #C6D1D9; padding: 12px 10px; text-decoration: none">Email</a>
+      <a href="https://linkedin.com/in/edensmith2025" style="color: #C6D1D9; padding: 12px 10px; text-decoration: none">LinkedIn ↗</a>
+    </div>
+  </div>
 </footer>
 
-<script src="../cursor.js" defer></script>
+</div>
+<script>
+// Respect reduced motion: pause autoplaying videos and show controls instead
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+}
+</script>
 </body>
 </html>
